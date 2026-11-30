@@ -1,0 +1,377 @@
+{
+ "comment": "Canonical cross-link registry for the CanaFind / FieldKit tool network. shell.py tools_block() and footer_links() generate from this list, minus the current product's own slug. Order matches the 2026-11-28 full linking pass; Estimate Maker + Quote Builder added 2026-11-29 (FieldKit Stage 3); Text to PDF + Print Prep (PDF group) and Solitaire (Games group) added 2026-11-29 (FieldKit Stage 4). Calorie Tracker + Lists + Sleep Sounds + Chess Clock added 2026-11-29 (FINAL-24 Batch E). Fraction & Rafter + Clinometer (Trades group) added 2026-11-29 (FINAL-24 Batch B).; Transcription + Screen Recorder + Business Card Maker (Creator & Business group) added 2026-11-29 (FINAL-24 Batch D). Review-Request Tool + Time Clock (Trades & Money group) added 2026-11-29 (FINAL-24 Batch C). Period Tracker (Life group, SLATE-168 Rank 1) added 2026-11-29 (Hourly Remake Build). Fix-It Bot (Life group, chatbot lane) added 2026-11-29. Storyseed (Creator group, personalized stories) added 2026-11-29. Card Scanner (Creator group, SLATE-168 Rank 2) added 2026-11-29 (Hourly Remake Build). Diary (Life group, SLATE-168 Rank 4) added 2026-11-29 (Hourly Remake Build). Recipe Keeper (Life group, SLATE-168 Rank 5) added 2026-11-29 (Hourly Remake Build). Envelope Budget (Life group, SLATE-168 Rank 6) added 2026-11-29 (Hourly Remake Build). Notes (Life group, SLATE-168 Rank 7) added 2026-11-29 (Hourly Remake Build). Workout Logger (Life group, SLATE-168 Rank 8) added 2026-11-29 (Hourly Remake Build). Collage Maker (Creator group, SLATE-168 Rank 9) added 2026-11-29 (Hourly Remake Build). Metronome (Creator group, SLATE-168 Rank 10) added 2026-11-29 (Hourly Remake Build). Honest QR Codes (Creator group, SLATE-168 Rank 11) added 2026-11-29 (Hourly Remake Build). 90 Days. No Later. (Life group, personalized growth) added 2026-11-29. Key Master (Creator group, local API-key vault) added 2026-11-29. Email Tracker (Trades & Money group, SLATE-168 Rank 12) added 2026-11-29 (Hourly Remake Build). Dictionary (Life group, SLATE-168 Rank 13) added 2026-11-29 (Hourly Remake Build). Old World Skills (Life group, knowledge tests + builds) added 2026-11-29. Weather (Life group, SLATE-168 Rank 14) added 2026-11-29 (Hourly Remake Build). Organize PDF (PDF group, SLATE-168 Rank 15) added 2026-11-29 (Hourly Remake Build). Grammar Checker (Creator group, SLATE-168 Rank 16) added 2026-11-29 (Hourly Remake Build). Radio Core (Life group, SLATE-168 Rank 17) added 2026-11-29 (Hourly Remake Build). Quote-to-Cash (Trades & Money group, SLATE-168 spaghetti Rank 18) added 2026-11-29 (Hourly Remake Build). What Do I Do With This? (Life group, SLATE-168 spaghetti Rank 19) added 2026-11-29 (Hourly Remake Build). Piano Sessions (Life group, CanaFind's order) added 2026-11-29. Sleep-Story Club (Life group, SLATE-168 spaghetti Rank 20) added 2026-11-29 (Hourly Remake Build). Sudoku + Life Path (Games group, live pages on canafind-games) + Tools Hub (front door, tools.canafind.workers.dev) added 2026-11-29 (Tools Hub build). Explain My Bill (Life group, SLATE-168 spaghetti Rank 21) added 2026-11-29 (Hourly Remake Build). Seasonal Home Checklist (Life group, SLATE-168 spaghetti Rank 22) added 2026-11-29 (Hourly Remake Build). Contractor Daily Log (Trades & Money group, SLATE-168 spaghetti Rank 23) added 2026-11-29 (Hourly Remake Build). Rent Chaser for Landlords (Trades & Money group, SLATE-168 spaghetti Rank 24) added 2026-11-30 (Hourly Remake Build). Winnie & Munson Story Club (Life group, SLATE-168 spaghetti Rank 25) added 2026-11-30 (Hourly Remake Build). Tool Library (Life group, SLATE-168 spaghetti Rank 26) added 2026-11-30 (Hourly Remake Build). Neighbourhood Paper (Creator group, SLATE-168 spaghetti Rank 27) added 2026-11-30 (Hourly Remake Build).",
+ "tools": [
+  {
+   "fieldkit": "Invoice Maker",
+   "name": "Invoice Chaser",
+   "slug": "invoice-chaser",
+   "url": "https://invoice-chaser.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Estimate Maker",
+   "name": "Estimate Maker",
+   "slug": "estimate-maker",
+   "url": "https://estimate-maker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "PDF Toolbox",
+   "name": "PDF Tools",
+   "slug": "pdf-tools",
+   "url": "https://pdf-tools.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Document Scanner",
+   "name": "Scan Document",
+   "slug": "scan-document",
+   "url": "https://pdf-tools.canafind.workers.dev/scan-document"
+  },
+  {
+   "fieldkit": "PDF Creator",
+   "name": "Text to PDF",
+   "slug": "text-to-pdf",
+   "url": "https://pdf-tools.canafind.workers.dev/text-to-pdf"
+  },
+  {
+   "fieldkit": "Print Prep",
+   "name": "Print Prep",
+   "slug": "print-prep",
+   "url": "https://print-prep.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Sign-a-PDF",
+   "name": "Sign a PDF",
+   "slug": "sign-pdf",
+   "url": "https://pdf-tools.canafind.workers.dev/sign-pdf"
+  },
+  {
+   "fieldkit": "PDF Organize Pages",
+   "name": "Organize PDF",
+   "slug": "organize-pdf",
+   "url": "https://organize-pdf.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Receipt Organizer",
+   "name": "Receipt Organizer",
+   "slug": "receipt-organizer",
+   "url": "https://receipt-organizer.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Contractor Quote Builder",
+   "name": "Quote Builder",
+   "slug": "quote-builder",
+   "url": "https://quote-builder.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Review-Request Tool",
+   "name": "Review Requests",
+   "slug": "review-request",
+   "url": "https://review-request.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Time Clock",
+   "name": "Time Clock",
+   "slug": "time-clock",
+   "url": "https://time-clock.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Email Tracker",
+   "name": "Email Tracker",
+   "slug": "email-tracker",
+   "url": "https://email-tracker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": null,
+   "name": "Trade Calculators",
+   "slug": "trade-calculators",
+   "url": "https://trade-calculators.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Fraction & Rafter Calculator",
+   "name": "Fraction & Rafter",
+   "slug": "fraction-rafter",
+   "url": "https://trade-calculators.canafind.workers.dev/fraction-calculator"
+  },
+  {
+   "fieldkit": "Clinometer + Bubble Level",
+   "name": "Clinometer + Level",
+   "slug": "clinometer",
+   "url": "https://trade-calculators.canafind.workers.dev/clinometer"
+  },
+  {
+   "fieldkit": null,
+   "name": "Focus Timer",
+   "slug": "focus-timer",
+   "url": "https://tinl-focus-timer.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": null,
+   "name": "75 Days. No Later.",
+   "slug": "75-days",
+   "url": "https://75-days.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": null,
+   "name": "Games",
+   "slug": "games",
+   "url": "https://canafind-games.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": null,
+   "name": "Solitaire",
+   "slug": "solitaire",
+   "url": "https://canafind-games.canafind.workers.dev/solitaire"
+  },
+  {
+   "fieldkit": null,
+   "name": "Trip Planner",
+   "slug": "trip-planner",
+   "url": "https://trip-planner.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Transcription",
+   "name": "Transcription",
+   "slug": "transcribe",
+   "url": "https://transcribe.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Screen Recorder",
+   "name": "Screen Recorder",
+   "slug": "screen-recorder",
+   "url": "https://screen-recorder.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Business Card Maker",
+   "name": "Business Card Maker",
+   "slug": "card-maker",
+   "url": "https://card-maker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Card Scanner",
+   "name": "Card Scanner",
+   "slug": "card-scanner",
+   "url": "https://card-scanner.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": null,
+   "name": "CanaFind Shop",
+   "slug": "shop",
+   "url": "https://canafind-shop.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Calorie Tracker",
+   "name": "Calorie Tracker",
+   "slug": "calorie-tracker",
+   "url": "https://calorie-tracker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Lists",
+   "name": "Lists",
+   "slug": "lists",
+   "url": "https://lists.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Sleep Sounds",
+   "name": "Sleep Sounds",
+   "slug": "sleep-sounds",
+   "url": "https://sleep-sounds.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Chess Clock",
+   "name": "Chess Clock",
+   "slug": "chess-clock",
+   "url": "https://canafind-games.canafind.workers.dev/chess-clock"
+  },
+  {
+   "fieldkit": "Period Tracker",
+   "name": "Period Tracker",
+   "slug": "period-tracker",
+   "url": "https://period-tracker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Diary",
+   "name": "Diary",
+   "slug": "diary",
+   "url": "https://diary.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Recipe Keeper",
+   "name": "Recipe Keeper",
+   "slug": "recipe-keeper",
+   "url": "https://recipe-keeper.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Envelope Budget",
+   "name": "Envelope Budget",
+   "slug": "envelope-budget",
+   "url": "https://envelope-budget.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Notes",
+   "name": "Notes",
+   "slug": "notes",
+   "url": "https://notes.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Workout Logger",
+   "name": "Workout Logger",
+   "slug": "workout-logger",
+   "url": "https://workout-logger.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Dictionary",
+   "name": "Dictionary",
+   "slug": "dictionary",
+   "url": "https://dictionary.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Fix-It Bot",
+   "name": "Fix-It Bot",
+   "slug": "fix-it-bot",
+   "url": "https://fix-it-bot.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Storyseed",
+   "name": "Storyseed",
+   "slug": "story-maker",
+   "url": "https://story-maker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Collage Maker",
+   "name": "Collage Maker",
+   "slug": "collage-maker",
+   "url": "https://collage-maker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Metronome",
+   "name": "Metronome",
+   "slug": "metronome",
+   "url": "https://metronome.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Honest QR Codes",
+   "name": "Honest QR Codes",
+   "slug": "qr-maker",
+   "url": "https://qr-maker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "90 Days. No Later.",
+   "name": "90 Days. No Later.",
+   "slug": "90-days",
+   "url": "https://90-days.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Key Master",
+   "name": "Key Master",
+   "slug": "key-master",
+   "url": "https://key-master.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Old World Skills",
+   "name": "Old World Skills",
+   "slug": "old-world-skills",
+   "url": "https://old-world-skills.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Weather",
+   "name": "Weather",
+   "slug": "weather",
+   "url": "https://weather.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Radio Core",
+   "name": "Radio Core",
+   "slug": "radio-core",
+   "url": "https://radio-core.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Grammar Checker",
+   "name": "Grammar Checker",
+   "slug": "grammar-checker",
+   "url": "https://grammar-checker.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Quote-to-Cash",
+   "name": "Quote-to-Cash",
+   "slug": "quote-to-cash",
+   "url": "https://quote-to-cash.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "What Do I Do With This?",
+   "name": "What Do I Do With This?",
+   "slug": "what-is-this",
+   "url": "https://what-is-this.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Piano Sessions",
+   "name": "Piano Sessions",
+   "slug": "piano-sessions",
+   "url": "https://piano-sessions.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Sleep-Story Club",
+   "name": "Sleep-Story Club",
+   "slug": "sleep-story-club",
+   "url": "https://sleep-story-club.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Explain My Bill",
+   "name": "Explain My Bill",
+   "slug": "explain-my-bill",
+   "url": "https://explain-my-bill.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Seasonal Home Checklist",
+   "name": "Seasonal Home Checklist",
+   "slug": "seasonal-home-checklist",
+   "url": "https://seasonal-home-checklist.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Sudoku",
+   "name": "Sudoku",
+   "slug": "sudoku",
+   "url": "https://canafind-games.canafind.workers.dev/sudoku"
+  },
+  {
+   "fieldkit": "Life Path",
+   "name": "Life Path",
+   "slug": "life-path",
+   "url": "https://canafind-games.canafind.workers.dev/life-path"
+  },
+  {
+   "fieldkit": "Contractor Daily Log",
+   "name": "Contractor Daily Log",
+   "slug": "contractor-daily-log",
+   "url": "https://contractor-daily-log.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Rent Chaser for Landlords",
+   "name": "Rent Chaser for Landlords",
+   "slug": "rent-chaser",
+   "url": "https://rent-chaser.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Winnie & Munson Story Club",
+   "name": "Winnie & Munson Story Club",
+   "slug": "winnie-munson-story-club",
+   "url": "https://winnie-munson-story-club.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Tool Library",
+   "name": "Tool Library",
+   "slug": "tool-library",
+   "url": "https://tool-library.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "Neighbourhood Paper",
+   "name": "Neighbourhood Paper",
+   "slug": "neighbourhood-paper",
+   "url": "https://neighbourhood-paper.canafind.workers.dev/"
+  },
+  {
+   "fieldkit": "CanaFind Tools Hub",
+   "name": "All Tools",
+   "slug": "tools-hub",
+   "url": "https://tools.canafind.workers.dev/"
+  }
+ ]
+}
